@@ -244,6 +244,7 @@
   "booking_success.action.audit_log": "Booking audit log",
   "booking_success.action.back": "Back",
   "booking_success.action.calculate_fare": "Get lowest fare",
+  "booking_success.action.lowest_fare": "Check lowest fare",
   "booking_success.action.cancel_all": "Cancel all",
   "booking_success.action.cancel_journey": "Cancel journey",
   "booking_success.action.cancel_service": "Cancel service",
@@ -269,6 +270,7 @@
   "booking_success.action.retry": "Retry",
   "booking_success.action.send_email": "Send email",
   "booking_success.action.separate_passengers": "Split passengers",
+  "booking_success.action.snapshot_pnr": "View snapshot",
   "booking_success.action.show_all": "Show all",
   "booking_success.action.supplement": "Add info",
   "booking_success.action.ticket_face": "E-ticket",
@@ -763,6 +765,7 @@
   "booking_text.seat_label": "Seat",
   "booking_text.ticket_face": "E-ticket",
   "check_lowest_price.book_ticket": "Book ticket",
+  "check_lowest_price.store_price": "Store price",
   "check_lowest_price.calculating": "Calculating price",
   "check_lowest_price.cheap_fare_options": "Low fare options",
   "check_lowest_price.no_result": "No results",
@@ -1719,5 +1722,12 @@
   "ticket_low_fare.tooltip.monitor_success_fee": "If tickets are monitored successfully, you will pay a service fee of {{amount}}{{currency}} difference between the new fare and the initial fare.",
   "ticket_low_fare.tooltip.no_fee_if_hunt_not_found": "You do not incur any fee if tickets are not hunted. You can cancel hunting anytime!",
   "ticket_low_fare.tooltip.no_fee_if_not_found": "You do not incur any fee if tickets are not monitored. You can cancel monitoring anytime!",
-  "ticket_low_fare.view_list": "View list"
+  "ticket_low_fare.view_list": "View list",
+  "navigation.website_manage": "Website Management",
+  "navigation.website_manage.affiliate_manage": "Member Management",
+  "navigation.website_manage.affiliate_list": "Employee List",
+  "navigation.website_manage.create_affiliate": "Create Employee",
+  "navigation.website_config": "Website Configuration",
+  "navigation.website_config.surcharge_fee": "Surcharge Fee",
+  "navigation.website_config.order_management": "Order Management"
 }

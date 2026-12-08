@@ -2,6 +2,7 @@
   "airport": {
     "HAN": "Noi Bai International Airport",
     "SGN": "Tan Son Nhat International Airport",
+    "LTH": "Long Thanh International Airport",
     "CXR": "Cam Ranh International Airport",
     "DAD": "Da Nang International Airport",
     "HUI": "Phu Bai International Airport",
@@ -3816,6 +3817,7 @@
   "city": {
     "HAN": "Hanoi",
     "SGN": "Ho Chi Minh City",
+    "LTH": "Dong Nai",
     "CXR": "Nha Trang",
     "DAD": "Da Nang",
     "HUI": "Hue",

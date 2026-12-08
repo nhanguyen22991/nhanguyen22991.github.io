@@ -2,6 +2,7 @@
   "airport": {
     "HAN": "Sân bay quốc tế Nội Bài",
     "SGN": "Sân bay quốc tế Tân Sơn Nhất",
+    "LTH": "Sân bay quốc tế Long Thành",
     "CXR": "Sân bay quốc tế Cam Ranh",
     "DAD": "Sân bay quốc tế Đà Nẵng",
     "HUI": "Sân bay quốc tế Phú Bài",
@@ -3816,6 +3817,7 @@
   "city": {
     "HAN": "Hà Nội",
     "SGN": "TP Hồ Chí Minh",
+    "LTH": "Đồng Nai",
     "CXR": "Nha Trang",
     "DAD": "Đà Nẵng",
     "HUI": "Huế",
