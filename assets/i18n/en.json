@@ -769,6 +769,7 @@
   "check_lowest_price.calculating": "Calculating price",
   "check_lowest_price.cheap_fare_options": "Low fare options",
   "check_lowest_price.no_result": "No results",
+  "check_lowest_price.no_result_body": "The fare class for which the price was being calculated is no longer available, please check your search criteria.",
   "check_lowest_price.no_fare_found": "Select passenger type and click Calculate fare to start",
   "check_lowest_price.greeting": "Hello valued agent",
   "check_lowest_price.please_select_passenger_and_calculate": "Please select the guest type and click Calculate Price to begin",

@@ -769,6 +769,7 @@
   "check_lowest_price.calculating": "Đang tính giá",
   "check_lowest_price.cheap_fare_options": "Option các giá rẻ",
   "check_lowest_price.no_result": "Không có kết quả",
+  "check_lowest_price.no_result_body": "Hạng vé đang tính giá đã không còn, vui lòng kiểm tra điều kiện tìm kiếm",
   "check_lowest_price.no_fare_found": "Chọn loại khách và bấm Tính giá để bắt đầu",
   "check_lowest_price.greeting": "Xin chào quý Đại lý",
   "check_lowest_price.please_select_passenger_and_calculate": "Vui lòng chọn loại khách và bấm Tính giá để bắt đầu",
